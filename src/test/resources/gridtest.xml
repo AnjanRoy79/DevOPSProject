@@ -1,0 +1,24 @@
+<suite name="Suite" parallel="tests" thread-count="3">
+
+  <test name="ChromeTest">
+    <parameter name="bname" value="Chrome"/>
+    <classes>
+      <class name="seleniumGrid.ParallelTest"/>
+    </classes>
+  </test>
+
+  <test name="FirefoxTest">
+    <parameter name="bname" value="Firefox"/>
+    <classes>
+      <class name="seleniumGrid.ParallelTest"/>
+    </classes>
+  </test>
+
+  <test name="EdgeTest">
+    <parameter name="bname" value="Edge"/>
+    <classes>
+      <class name="seleniumGrid.ParallelTest"/>
+    </classes>
+  </test>
+
+</suite>
